@@ -1,0 +1,22 @@
+/* GENERIC PAGE STYLES (About, Features, Contact) */
+.page {
+  min-height: 80vh;
+  padding: 140px 120px;
+}
+
+.page h1 {
+  font-size: 48px;
+  margin-bottom: 24px;
+}
+
+.page p,
+.page li {
+  font-size: 16px;
+  color: #d1d1d1;
+  line-height: 1.6;
+}
+
+.page ul {
+  margin-top: 20px;
+  padding-left: 20px;
+}

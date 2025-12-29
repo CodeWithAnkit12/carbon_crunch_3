@@ -1,0 +1,49 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 80px;
+}
+
+/* LEFT LOGO */
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: white;
+}
+
+/* RIGHT SIDE (links + button together) */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+/* MENU LINKS */
+.nav-links {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+
+.nav-links li {
+  font-size: 18px;
+  color: #d1d1d1;
+  cursor: pointer;
+}
+
+.nav-links li:hover {
+  color: white;
+}
+
+/* CONNECT WALLET BUTTON */
+.wallet-btn {
+  background: white;
+  color: black;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
